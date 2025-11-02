@@ -26,13 +26,12 @@ def finish(coins):
 
 
 def gambling(deal, money):
-    while deal > 0:
+    while deal-- > 0:
         guess = roulette()
-        deal = deal - 1
         if guess:
-            money = money + 50
+            money += 50
         else:
-            money = money - 25
+            money -= 25
         print('current money: ', money)
         if money <= 0:
             print('you lost all the money')
